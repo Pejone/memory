@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4f46e5">
+  <title>Memory Parole</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Memory Parole</h1>
+      <div class="stats">
+        <span>Round: <strong id="round-display">1</strong></span>
+        <span>Totale: <strong id="total-score-display">0</strong> pt</span>
+      </div>
+    </header>
+
+    <!-- Schermata Iniziale -->
+    <section id="start-screen" class="screen active">
+      <p>Memorizza le 5 parole nell'ordine in cui appaiono, poi cliccale nella stessa sequenza il più velocemente possibile.</p>
+      <button id="start-btn" class="btn primary">Inizia Round</button>
+    </section>
+
+    <!-- Fase 1: Memorizzazione -->
+    <section id="memorize-screen" class="screen">
+      <p class="hint">Memorizza l'ordine...</p>
+      <div id="word-flash" class="word-card"></div>
+      <div id="progress-dots" class="dots"></div>
+    </section>
+
+    <!-- Fase 2: Selezione (Recall) -->
+    <section id="recall-screen" class="screen">
+      <p class="hint">Clicca le parole nell'ordine esatto (<span id="step-counter">0</span>/5)</p>
+      <div id="timer-display" class="timer">0.0s</div>
+      <div id="word-buttons" class="button-grid"></div>
+    </section>
+
+    <!-- Fase 3: Risultato -->
+    <section id="result-screen" class="screen">
+      <h2 id="result-title">Ottimo lavoro!</h2>
+      <div class="result-details">
+        <p>Parole corrette: <strong id="correct-count">0/5</strong></p>
+        <p>Tempo impiegato: <strong id="time-taken">0.00s</strong></p>
+        <p class="round-points">+<span id="round-score">0</span> punti</p>
+      </div>
+      <div id="sequence-review" class="review-box"></div>
+      <button id="next-btn" class="btn primary">Prossimo Round</button>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
