@@ -1,11 +1,11 @@
 const WORDS_POOL = [
-  "Mela", "Treno", "Nuvola", "Chitarra", "Orologio", "Montagna", "Specchio", "Lampada",
-  "Finestra", "Giardino", "Oceano", "Castello", "Farfalla", "Tappeto", "Bussola", "Vulcano",
-  "Cuscino", "Ombrello", "Stella", "Ponte", "Foresta", "Deserto", "Sabbia", "Fulmine",
-  "Ancora", "Violino", "Pianeta", "Cassetto", "Martello", "Smeraldo", "Balena", "Aquila",
-  "Torre", "Sentiero", "Cristallo", "Fiamma", "Ghiaccio", "Vento", "Radice", "Foglia",
-  "Miele", "Argento", "Corallo", "Labirinto", "Mosaico", "Lanterna", "Scudo", "Spada",
-  "Corona", "Pergamena", "Clessidra", "Telescopio", "Piuma", "Inchiostro", "Bilancia", "Chiave"
+  "Pomo", "Aniso", "Vunola", "Guitarra", "Tramaj", "Lepiccia", "Grafola", "Panlada",
+  "Alsame", "Fjore", "Prealbero", "Ombrela", "Otpo", "Rupè", "Visonte", "Uleccio",
+  "Vlavola", "Pilutone", "Tasurno", "Sapuk", "Pjetra", "Nipolo", "Biassa", "Mulfine",
+  "Pmopa", "Porzel", "Pintano", "Pinese", "Tarmello", "Immeraldo", "Valena", "Aguila",
+  "Vezpa", "UomodiRame", "Pieron", "Fjamma", "Giaz", "Venzo", "Radise", "Foja",
+  "Mjele", "Prinzipe", "Corallo", "Labirinzo", "Gnelo", "Msoca", "Gusero", "Daspa",
+  "Skey", "Piraca", "Pirenetta", "Salpippa", "Pjuma", "Leccale", "Balanza", "Zavatton"
 ];
 
 let currentRound = 1;
